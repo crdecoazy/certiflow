@@ -1,0 +1,15 @@
+# Backend Local Environment Configuration (.env)
+DATABASE_URL=postgres://username:password@database.example.com:5432/certiflow_db?sslmode=require
+JWT_SECRET_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiYWRtaW4iOnRydWUsImlhdCI6MTUxNjIzOTAyMn0.KMUFsIDTnFmyG3nMiGM6H9FNFUROf3wh7SmqJp-QV30
+ENVIRONMENT=production
+PORT=5000
+FRONTEND_URL=https://certiflow.ultraclg.site
+BACKEND_URL=https://certiflow.ultraclg.site
+DATABASE_SSL=true
+
+# SMTP / Email Service Configuration
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=blacksideinmylife@gmail.com
+SMTP_PASS=rxsmbgxmglcusifz
+SMTP_FROM="CertiFlow Admin <blacksideinmylife@gmail.com>"

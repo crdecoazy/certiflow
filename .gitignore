@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+*/node_modules/
+package-lock.json.bak
+yarn.lock
+pnpm-lock.yaml
+
+# Next.js Build & Outputs
+.next/
+*/.next/
+out/
+*/out/
+build/
+*/build/
+dist/
+*/dist/
+
+# Environment Variables & Secrets
+.env
+.env*.local
+.env.development
+.env.test
+.env.production
+*/.env
+*/.env*.local
+*/.env.development
+*/.env.test
+*/.env.production
+
+# Local Database & Storage
+backend/data/*.json
+backend/data/*.sqlite
+backend/data/*.db
+data/
+*.sqlite
+*.db
+
+# Logs & Debugging
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Diagnostic & IDE Configs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# OS Metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Vercel & Deployment
+.vercel
