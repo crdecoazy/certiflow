@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CertiFlow: Smart College Certification Verification Portal
 
 CertiFlow is a comprehensive, blockchain-backed student management and credentialing system. It manages the entire lifecycle of a student's academic identity—from initial secure registration via Email OTP verification to course alignment and grievance handling, all the way through to graduation and tamper-proof blockchain credentialing.
@@ -177,3 +178,7 @@ SMTP_USER=your_ses_smtp_username
 SMTP_PASS=your_ses_smtp_password
 SMTP_FROM="CertiFlow Credentialing <certifications@certiflow.university.edu>"
 ```
+=======
+# certiflow
+this is project of certification  mangegement
+>>>>>>> 54616f11261880495364b2af46dbba091749c562
